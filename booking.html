@@ -4,6 +4,7 @@
     <meta charset="utf-8" />
     <title>Kafé Hörnet - Boka bord</title>
     <link rel="stylesheet" href="style.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   </head>
   <body>
     <header>
@@ -35,6 +36,16 @@
 
         <label>Tid</label>
         <input type="time" id="tid" name="tid" required />
+        <select id="tid" name="tid">
+          <option value="09:00">09:00</option>
+          <option value="10:00">10:00</option>
+          <option value="11:00">11:00</option>
+          <option valule="12:00">12:00</option>
+          <option value="13:00">13:00</option>
+          <option value="14:00">14:00</option>
+          <option value="15:00">15:00</option>
+          <option value="16:00">16:00</option>
+        </select>
 
         <label>Antal personer</label>
         <input type="number" id="antal-personer" name="antal-personer" min="1" max="8" required />
@@ -44,6 +55,7 @@
 
         <button type="submit" class="knapp">Skicka bokning</button>
       </form>
+      
 
       <h2>Bra att veta</h2>
       <ul>
@@ -63,6 +75,7 @@
         09.00-17.00
       </p>
       <p><strong>Kontakt</strong> hej@kafehornet.example. 08-123 456 78</p>
+      <p>© Kafé Hörnet 2026</p>
     </footer>
     <script src="script.js"></script>
   </body>
