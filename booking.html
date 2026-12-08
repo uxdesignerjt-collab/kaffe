@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="utf-8" />
+    <title>Kafé Hörnet - Boka bord</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <strong>Kafé Hörnet</strong>
+      <button class="mobilknapp">Meny ☰</button>
+      <nav>
+        <a href="index.html"> Start</a>
+        <a href="menu.html">Meny</a>
+        <a href="booking.html"> Boka bord</a>
+      </nav>
+    </header>
+
+    <main>
+      <h1>Boka bord</h1>
+      <p class="ingress">
+        Fyll i formuläret så bekräftar vi via e-post inom en timme under
+        öppettid.Sällskap över 8 personer: ring oss.
+      </p>
+
+      <form>
+        <label> Namn</label>
+        <input type="text" id="namn" name="namn" required />
+
+        <label>E-post</label>
+        <input type="email" id="epost" name="epost" required />
+
+        <label>Datum</label>
+        <input type="date" id="datum" name="datum" required />
+
+        <label>Tid</label>
+        <input type="time" id="tid" name="tid" required />
+
+        <label>Antal personer</label>
+        <input type="number" id="antal-personer" name="antal-personer" min="1" max="8" required />
+
+        <label> Meddelnade(frivilligt)</label>
+        <textarea id="meddelande" name="meddelande" rows="3"></textarea>
+
+        <button type="submit" class="knapp">Skicka bokning</button>
+      </form>
+
+      <h2>Bra att veta</h2>
+      <ul>
+        <li>Bordet hålls i 15 minuter efter bokad tid.</li>
+        <li>Vi har barnstolar och plats för barnvagn</li>
+        <li>Hundar är välkommna på uteserveringen.</li>
+      </ul>
+    </main>
+
+    <footer>
+      <p>
+        <strong>Hitta hit:</strong> Hörngatan 12, 118 65 Stockholm. Två minuter
+        från Maria torgets tunnelbana.
+      </p>
+      <p>
+        <strong>Öppettider:</strong> Måndag-fredag 07.30-18.00. Lördag-Söndag.
+        09.00-17.00
+      </p>
+      <p><strong>Kontakt</strong> hej@kafehornet.example. 08-123 456 78</p>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
