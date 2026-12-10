@@ -132,7 +132,7 @@ textarea {
   font: inherit;
   border: 1px solid #e6dccf;
   border-radius: 8px;
-  box-sizing: boder-box;
+  box-sizing: border-box;
   }
 
 .felmeddelande { 
@@ -191,4 +191,16 @@ nav.open {
   display: flex;
   flex-direction: column;
   gap: 10px;
+}
+@media (max-width: 699px) {
+  .hero,
+  .favoriter,
+  .boka-layout,
+  .footer-kolumner {
+    flex-direction: column;
+  }
+  .hero img,
+  .hero-text {
+    width: 100%;
+  }
 }
